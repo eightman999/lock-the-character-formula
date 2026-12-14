@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Lock sheet: Character MIO, 12, bob cut, red hoodie, one star earring. Repeat her full description in every prompt, keep seed and voice ID fixed, change only scene and pose."
+TEXT = "CHARACTER LOCK FORMULA: (1) Define once: NAME=Mio, age 12, chin-length black bob, red hoodie, star earring on left ear, voice = warm alto, ID VOICE-7. (2) Every shot prompt = 'Mio, 12, chin-length black bob, red hoodie, star earring on left ear, [EXPRESSION], [POSE], [SCENE], same face, same outfit, 2D anime, 16:9' - never paraphrase the locked traits. (3) Generate a neutral reference frame first and image-reference it in all shots; keep the same seed family and VOICE-7 for every line of dialogue; change only expression, pose and scene slots."
 
 
 def main():
